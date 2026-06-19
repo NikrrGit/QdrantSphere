@@ -1,0 +1,2 @@
+# QdrantSphere
+ Semantic Search engine
